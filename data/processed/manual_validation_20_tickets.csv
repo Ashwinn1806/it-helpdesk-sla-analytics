@@ -1,0 +1,21 @@
+ticket_id,priority,ticket_status,created_timestamp,resolved_timestamp,reopen_count,is_weekend,sla_target_hours,resolution_time_hours,ticket_age_hours,sla_status
+INC-00001,P4 - Low,Resolved,2025-02-02 16:50:18,2025-02-03 22:28:06,0,1,72.0,29.63,,Met
+INC-00002,P3 - Medium,Resolved,2025-10-13 06:31:51,2025-10-14 04:30:03,0,0,24.0,21.97,,Met
+INC-00004,P3 - Medium,Resolved,2025-10-18 10:09:23,2025-10-19 04:46:35,0,1,24.0,18.62,,Met
+INC-00005,P2 - High,Resolved,2025-11-24 11:14:51,2025-11-24 15:52:03,0,0,8.0,4.62,,Met
+INC-00007,P2 - High,Closed,2025-04-11 22:33:48,2025-04-12 02:05:36,0,0,8.0,3.53,,Met
+INC-00008,P2 - High,Closed,2025-04-13 11:55:22,2025-04-13 15:16:58,0,1,8.0,3.36,,Met
+INC-00006,P3 - Medium,Closed,2025-03-31 09:24:54,2025-04-02 02:51:54,0,0,24.0,41.45,,Breached
+INC-00011,P3 - Medium,Closed,2025-03-15 09:42:11,2025-03-17 08:45:47,0,1,24.0,47.06,,Breached
+INC-00012,P3 - Medium,Closed,2025-06-01 18:28:22,2025-06-03 13:46:22,0,1,24.0,43.3,,Breached
+INC-00020,P3 - Medium,Closed,2025-09-27 09:29:59,2025-09-28 15:55:11,0,1,24.0,30.42,,Breached
+INC-00025,P2 - High,Closed,2025-07-15 08:51:32,2025-07-16 03:35:20,0,0,8.0,18.73,,Breached
+INC-00003,P2 - High,Resolved,2025-07-22 10:09:45,2025-07-23 04:09:09,2,0,8.0,17.99,,Breached
+INC-00009,P2 - High,Closed,2025-06-18 14:02:40,2025-06-19 12:20:04,2,0,8.0,22.29,,Breached
+INC-00040,P1 - Critical,Closed,2025-03-12 08:02:36,2025-03-12 22:06:12,2,0,4.0,14.06,,Breached
+INC-00014,P2 - High,In Progress,2025-04-26 09:27:48,,0,1,8.0,,5990.54,Open - Overdue
+INC-00019,P4 - Low,In Progress,2025-02-22 12:32:31,,0,1,72.0,,7499.46,Open - Overdue
+INC-00023,P1 - Critical,Closed,2025-11-03 16:54:06,,1,0,4.0,,1399.1,Open - Overdue
+INC-00031,P3 - Medium,In Progress,2025-10-18 13:12:21,,0,1,24.0,,1786.79,Open - Overdue
+INC-00010,P4 - Low,Closed,2025-12-18 08:13:24,2025-12-20 10:56:00,0,0,72.0,50.71,,Met
+INC-00013,P3 - Medium,Closed,2025-06-11 18:37:56,2025-06-11 23:51:44,0,0,24.0,5.23,,Met

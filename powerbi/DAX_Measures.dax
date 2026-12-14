@@ -1,0 +1,197 @@
+// ============================================================================
+// IT Help-Desk Ticket Analysis & SLA Analytics — Complete DAX Measure Library
+// Compatible with Star Schema: fact_tickets + dim_priority + dim_category +
+// dim_team + dim_date + dim_sla_policy + data_quality_summary
+// ============================================================================
+
+// ----------------------------
+// PAGE 1: EXECUTIVE OVERVIEW
+// ----------------------------
+
+Total Tickets =
+COUNTROWS(fact_tickets)
+
+Resolved Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[is_resolved] = 1
+)
+
+Open Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[is_resolved] = 0
+)
+
+Overdue Open Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[sla_status] = "Open - Overdue"
+)
+
+Average Resolution Time (Hrs) =
+CALCULATE(
+    AVERAGE(fact_tickets[resolution_time_hours]),
+    fact_tickets[is_resolved] = 1
+)
+
+Median Resolution Time (Hrs) =
+CALCULATE(
+    MEDIAN(fact_tickets[resolution_time_hours]),
+    fact_tickets[is_resolved] = 1
+)
+
+SLA Met Count =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[sla_status] = "Met"
+)
+
+SLA Breached Count =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[sla_status] = "Breached"
+)
+
+SLA Compliance % =
+DIVIDE(
+    [SLA Met Count],
+    [Resolved Tickets],
+    0
+)
+
+SLA Breach % =
+DIVIDE(
+    [SLA Breached Count],
+    [Resolved Tickets],
+    0
+)
+
+Average CSAT =
+AVERAGE(fact_tickets[customer_satisfaction_rating])
+
+// ----------------------------
+// PAGE 2: SLA PERFORMANCE
+// ----------------------------
+
+Average Open Ticket Age (Hrs) =
+CALCULATE(
+    AVERAGE(fact_tickets[ticket_age_hours]),
+    fact_tickets[is_resolved] = 0
+)
+
+Average First Response (Hrs) =
+AVERAGE(fact_tickets[first_response_hours])
+
+SLA Target (Hrs) =
+AVERAGE(dim_sla_policy[resolution_target_hours])
+
+MoM Ticket Change =
+VAR CurrentMonthTickets = [Total Tickets]
+VAR PrevMonthTickets =
+    CALCULATE(
+        [Total Tickets],
+        DATEADD(dim_date[full_date], -1, MONTH)
+    )
+RETURN
+IF(
+    NOT ISBLANK(PrevMonthTickets),
+    CurrentMonthTickets - PrevMonthTickets,
+    BLANK()
+)
+
+MoM SLA Compliance Delta =
+VAR CurrentSLA = [SLA Compliance %]
+VAR PrevSLA =
+    CALCULATE(
+        [SLA Compliance %],
+        DATEADD(dim_date[full_date], -1, MONTH)
+    )
+RETURN
+IF(
+    NOT ISBLANK(PrevSLA),
+    CurrentSLA - PrevSLA,
+    BLANK()
+)
+
+Weekend SLA Compliance % =
+CALCULATE(
+    [SLA Compliance %],
+    fact_tickets[is_weekend] = 1
+)
+
+Weekday SLA Compliance % =
+CALCULATE(
+    [SLA Compliance %],
+    fact_tickets[is_weekend] = 0
+)
+
+// ----------------------------
+// PAGE 3: TICKET ANALYSIS
+// ----------------------------
+
+Weekend Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[is_weekend] = 1
+)
+
+Tickets per Technician =
+DIVIDE(
+    [Total Tickets],
+    DISTINCTCOUNT(fact_tickets[assigned_technician]),
+    0
+)
+
+Reopened Tickets =
+CALCULATE(
+    COUNTROWS(fact_tickets),
+    fact_tickets[reopen_count] > 0
+)
+
+Reopen Rate % =
+DIVIDE(
+    [Reopened Tickets],
+    [Total Tickets],
+    0
+)
+
+// ----------------------------
+// PAGE 4: DATA QUALITY
+// ----------------------------
+
+DQ Total Raw Records =
+MAX(data_quality_summary[total_raw_records])
+
+DQ Quarantined Records =
+COUNTROWS(quarantined_tickets)
+
+DQ Duplicate Tickets =
+CALCULATE(
+    SUM(data_quality_summary[record_count]),
+    data_quality_summary[metric_name] = "Duplicate Tickets"
+)
+
+DQ Invalid Timestamps =
+CALCULATE(
+    SUM(data_quality_summary[record_count]),
+    data_quality_summary[metric_name] IN {
+        "Invalid Created Timestamps",
+        "Invalid Resolved Timestamps"
+    }
+)
+
+DQ Negative Intervals =
+CALCULATE(
+    SUM(data_quality_summary[record_count]),
+    data_quality_summary[metric_name] = "Negative Time Intervals"
+)
+
+DQ Missing Categories (Imputed) =
+SUM(fact_tickets[was_category_missing])
+
+DQ Missing Priorities (Defaulted) =
+SUM(fact_tickets[was_priority_missing])
+
+DQ Closed Missing Resolution TS =
+SUM(fact_tickets[missing_resolved_ts_flag])

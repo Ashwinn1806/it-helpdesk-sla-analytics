@@ -1,0 +1,26 @@
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & secrets
+.env
+*.pem
+*.key
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Oracle / Docker runtime volumes & logs
+*.log
+oracle_data/
+
+# Power BI temporary/cache files (keep .pbix / .pbip if intentionally tracked)
+*.pbit.tmp
+powerbi/*.tmp

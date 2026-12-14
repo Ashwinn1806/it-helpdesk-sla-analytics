@@ -1,0 +1,5 @@
+sla_policy_id,priority_id,priority_name,response_target_hours,resolution_target_hours,calendar_basis
+1,1,P1 - Critical,0.5,4.0,24x7 Calendar Hours
+2,2,P2 - High,1.0,8.0,24x7 Calendar Hours
+3,3,P3 - Medium,4.0,24.0,24x7 Calendar Hours
+4,4,P4 - Low,8.0,72.0,24x7 Calendar Hours

@@ -1,0 +1,20 @@
+services:
+  oracle-free:
+    image: gvenzl/oracle-free:23-slim
+    container_name: helpdesk-oracle-free
+    ports:
+      - "1521:1521"
+    environment:
+      ORACLE_PASSWORD: ${ORACLE_SYS_PASSWORD:-ChangeMeSysPass123}
+      APP_USER: ${ORACLE_USER:-helpdesk_user}
+      APP_USER_PASSWORD: ${ORACLE_PASSWORD:-ChangeMeStrongPass123}
+    volumes:
+      - oracle_data:/opt/oracle/oradata
+    healthcheck:
+      test: ["CMD", "healthcheck.sh"]
+      interval: 15s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  oracle_data:

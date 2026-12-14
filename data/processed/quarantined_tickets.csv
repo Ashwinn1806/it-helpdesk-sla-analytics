@@ -1,0 +1,186 @@
+ticket_id,created_timestamp,first_response_timestamp,resolved_timestamp,priority,category,subcategory,assigned_team,assigned_technician,ticket_status,reopen_count,customer_satisfaction_rating,resolution_time,sla_status,quarantine_reason
+INC-00487,2025-10-08 14:52:27,2025-10-08 21:19:27,2025-10-08 07:07:55,P3 - Medium,Software,License Error,Service Desk L1,Ananya Rao,Closed,0,5.0,-7.74,Met,Negative time interval
+INC-00472,2025-06-19 09:48:05,2025-06-19 10:02:29,INVALID_DATE,P2 - High,Access Management,AD Group Access,IAM & Access Team,Rahul Gupta,Resolved,0,5.0,3.83,Met,Invalid resolved_timestamp
+INC-01127,2025-01-07 20:32:50,2025-01-08 00:28:02,2025-01-07 16:49:31,P3 - Medium,Infrastructure,Storage Full,Cloud & Infrastructure,Harsh Vardhan,Resolved,0,4.0,-3.72,Met,Negative time interval
+INC-03095,2025-04-14 17:16:23,2025-04-14 17:29:35,2025-04-14 12:29:06,P2 - High,Email,Shared Mailbox,Service Desk L1,Karan Sharma,Resolved,0,5.0,-4.79,Met,Negative time interval
+INC-00081,2025-10-10 00:37:30,2025-10-10 08:44:06,2025-10-11 21:07:30,P4 - Low,Infrastructure,Certificate Expiry,Cloud & Infrastructure,Tanvi Kulkarni,Closed,0,5.0,44.5,Met,Duplicate ticket_id
+INC-05014,2025-09-29 08:33:31,2025-09-29 09:10:43,2025/99/01,P2 - High,Hardware,Monitor,Endpoint Engineering,Sneha Iyer,Closed,0,3.0,4.58,Met,Invalid resolved_timestamp
+INC-00502,2025-04-01 11:39:34,2025-04-01 12:22:46,INVALID_DATE,P3 - Medium,Network,LAN Port,Network Operations,Arjun Kapoor,Closed,0,4.0,16.24,Met,Invalid resolved_timestamp
+INC-04057,2025-08-01 18:34:05,2025-08-01 23:10:41,2025-08-01 13:00:43,P4 - Low,Software,ERP Client,Service Desk L1,Ananya Rao,Resolved,0,3.0,-5.56,Breached,Negative time interval
+INC-04594,2025-05-27 09:03:16,2025-05-27 09:42:16,2025-05-27 04:35:22,P3 - Medium,Security,Privilege Escalation,Cybersecurity SOC,Ritu Malhotra,Closed,0,5.0,-4.46,Met,Negative time interval
+INC-04511,2025-04-06 00:45:11,2025-04-06 03:25:59,2025-04-05 22:50:58,P3 - Medium,Database,Query Timeout,Database Administration,Varun Desai,Closed,0,3.0,-1.9,Breached,Negative time interval
+INC-03205,2025-08-11 11:28:14,2025-08-11 13:21:02,2025/99/01,P3 - Medium,Software,Browser Issue,Service Desk L1,Neha Verma,Closed,0,4.0,16.31,Met,Invalid resolved_timestamp
+INC-00801,2025-07-19 00:28:11,2025-07-19 01:49:47,2025-07-19 20:44:59,P3 - Medium,Access Management,SSO Lockout,IAM & Access Team,Nikhil Tiwari,Closed,0,4.0,20.28,Met,Duplicate ticket_id
+INC-05041,2025-09-21 09:13:50,2025-09-21 10:09:38,,P2 - High,Email,Shared Mailbox,Service Desk L1,Neha Verma,Closed,0,,,Breached,Duplicate ticket_id
+INC-01040,2025-04-29 18:40:33,2025-04-29 19:09:57,INVALID_DATE,P2 - High,Software,Browser Issue,Service Desk L1,Ananya Rao,Closed,3,,20.77,Breached,Invalid resolved_timestamp
+INC-02816,2025-07-31 21:29:49,2025-07-31 22:50:13,2025-07-31 18:35:43,P1 - Critical,Infrastructure,Certificate Expiry,Cloud & Infrastructure,Tanvi Kulkarni,Closed,0,3.0,-2.9,Met,Negative time interval
+INC-00080,2025-01-21 13:43:34,2025-01-21 14:09:58,2025-01-21 16:41:46,P1 - Critical,Network,VPN Disconnect,Network Operations,Arjun Kapoor,Closed,0,5.0,2.97,Met,Duplicate ticket_id
+INC-00347,2025-08-24 15:53:45,2025-08-24 17:08:09,2025-08-25 15:02:45,P4 - Low,Software,MS Office,Service Desk L1,Vikram Joshi,Closed,0,4.0,23.15,Met,Duplicate ticket_id
+INC-05056,2025-06-21 04:41:53,2025-06-21 07:19:05,2025/99/01,P3 - Medium,Network,DNS Error,Network Operations,Arjun Kapoor,Resolved,0,5.0,15.01,Met,Invalid resolved_timestamp
+INC-02196,2025-08-22 16:09:18,2025-08-23 05:31:30,2025-08-23 21:03:18,P4 - Low,Hardware,Laptop,Endpoint Engineering,Priya Nair,Closed,0,5.0,28.9,Met,Duplicate ticket_id
+INC-01224,2025-04-02 16:37:18,2025-04-02 19:27:06,2025-04-02 21:18:42,P3 - Medium,Infrastructure,VM Down,Cloud & Infrastructure,Tanvi Kulkarni,Resolved,0,5.0,4.69,Met,Duplicate ticket_id
+INC-03753,2025-13-45 99:00:00,2025-08-16 06:59:55,2025-08-16 12:20:19,P1 - Critical,Software,MS Office,Service Desk L1,Vikram Joshi,Closed,0,1.0,5.86,Breached,Invalid created_timestamp
+INC-03476,2025-03-29 13:44:59,2025-03-29 15:11:23,2025-03-29 20:04:47,P2 - High,Hardware,Docking Station,Endpoint Engineering,Aarav Mehta,Resolved,0,3.0,6.33,Met,Duplicate ticket_id
+INC-00440,2025-02-12 18:09:05,2025-02-12 23:25:17,2025-02-13 13:11:29,P3 - Medium,Access Management,AD Group Access,IAM & Access Team,Nikhil Tiwari,Closed,0,4.0,19.04,Met,Duplicate ticket_id
+INC-04777,2025-04-12 11:40:38,2025-04-12 13:49:38,2025-04-14 20:50:14,P4 - Low,Software,Browser Issue,Service Desk L1,Ananya Rao,Closed,0,,57.16,Met,Duplicate ticket_id
+INC-04338,2025-01-19 14:20:37,2025-01-19 15:46:25,2025-01-19 20:35:37,P3 - Medium,Software,Browser Issue,Service Desk L1,Karan Sharma,Closed,0,4.0,6.25,Met,Duplicate ticket_id
+INC-03569,,2025-02-13 17:55:47,2025-02-14 00:35:59,P2 - High,Access Management,MFA Token,IAM & Access Team,Rahul Gupta,Closed,1,1.0,7.03,Met,Invalid created_timestamp
+INC-03407,2025-11-19 02:28:02,2025-11-19 03:21:26,2025-11-18 21:31:21,P3 - Medium,Hardware,Printer,Endpoint Engineering,Rohan Kulkarni,Closed,0,5.0,-4.94,Met,Negative time interval
+INC-00466,2025-04-23 11:40:44,2025-04-23 11:53:56,2025-04-23 21:13:44,P3 - Medium,Hardware,Printer,Endpoint Engineering,Rohan Kulkarni,Closed,0,4.0,9.55,Met,Duplicate ticket_id
+INC-02894,2025-13-45 99:00:00,2025-07-18 11:04:15,2025-07-18 11:13:15,P2 - High,Security,Privilege Escalation,Cybersecurity SOC,Aditya Saxena,Closed,0,5.0,1.72,Met,Invalid created_timestamp
+INC-01481,2025-07-05 17:17:32,2025-07-05 17:55:20,2025-07-05 08:16:17,P3 - Medium,Network,VPN Disconnect,Network Operations,Siddharth Bose,Closed,0,5.0,-9.02,Met,Negative time interval
+INC-01104,2025-03-20 08:49:42,2025-03-20 08:59:54,,P1 - Critical,Software,Browser Issue,Service Desk L1,Ananya Rao,Closed,0,5.0,,Met,Duplicate ticket_id
+INC-00416,2025-06-17 12:11:19,2025-06-17 15:07:07,2025-06-17 10:12:15,P3 - Medium,Access Management,SSO Lockout,IAM & Access Team,Meera Krishnan,Closed,0,5.0,-1.98,Met,Negative time interval
+INC-01407,2025-10-03 12:18:13,2025-10-04 03:35:01,2025-10-03 04:06:21,P4 - Low,Software,License Error,Service Desk L1,Neha Verma,Closed,0,5.0,-8.2,Met,Negative time interval
+INC-02930,2025-13-45 99:00:00,2025-04-22 12:31:10,2025-04-24 02:40:10,P3 - Medium,Database,Backup Failure,Database Administration,Varun Desai,Resolved,0,4.0,38.51,Breached,Invalid created_timestamp
+INC-00587,2025-05-19 08:13:18,2025-05-19 09:03:06,2025-05-20 09:13:54,P2 - High,Network,Wi-Fi Drop,Network Operations,Divya Menon,Closed,2,3.0,25.01,Breached,Duplicate ticket_id
+INC-02288,2025-07-27 11:45:19,2025-07-27 12:06:19,,P4 - Low,Email,Spam Filter,Service Desk L1,Karan Sharma,In Progress,0,,,Pending,Duplicate ticket_id
+INC-00069,2025-06-23 10:23:51,2025-06-23 14:58:39,2025-06-23 03:57:58,P3 - Medium,Security,Endpoint Quarantine,Cybersecurity SOC,Aditya Saxena,Closed,0,5.0,-6.43,Met,Negative time interval
+INC-03683,2025-12-29 09:53:06,2025-12-29 14:39:18,2025-12-29 02:04:10,P3 - Medium,Email,Shared Mailbox,Service Desk L1,Pooja Bansal,Closed,0,4.0,-7.82,Met,Negative time interval
+INC-01537,2025-03-19 10:57:30,2025-03-19 18:09:30,2025-03-19 18:18:30,P3 - Medium,Software,MS Office,Service Desk L1,Vikram Joshi,Resolved,0,4.0,7.35,Met,Duplicate ticket_id
+INC-04760,2025-03-02 13:04:47,2025-03-02 15:52:47,2025-03-02 16:01:47,P3 - Medium,Software,License Error,Service Desk L1,Karan Sharma,Closed,0,4.0,2.95,Met,Duplicate ticket_id
+INC-02513,2025-08-19 19:09:32,2025-08-19 19:19:44,2025-08-20 01:50:20,P2 - High,Infrastructure,Certificate Expiry,Cloud & Infrastructure,Tanvi Kulkarni,Closed,0,4.0,6.68,Met,Duplicate ticket_id
+INC-02988,2025-05-09 16:13:58,2025-05-10 00:01:22,2025-05-10 17:03:46,P4 - Low,Hardware,Printer,Endpoint Engineering,Rohan Kulkarni,Closed,0,,24.83,Met,Duplicate ticket_id
+INC-05214,2025-09-12 12:46:44,2025-09-12 13:12:32,2025-09-12 18:15:32,P3 - Medium,Software,ERP Client,Service Desk L1,Ananya Rao,Resolved,0,,5.48,Met,Duplicate ticket_id
+INC-04311,2025-01-01 14:29:03,2025-01-02 04:23:39,2025-01-01 13:01:46,P4 - Low,Hardware,Docking Station,Endpoint Engineering,Priya Nair,Closed,0,5.0,-1.45,Met,Negative time interval
+INC-00030,2025-12-17 09:03:40,2025-12-17 09:45:40,2025-12-17 14:54:40,P3 - Medium,Email,Calendar Sharing,Service Desk L1,Pooja Bansal,Closed,0,5.0,5.85,Met,Duplicate ticket_id
+INC-00427,2025-05-26 17:18:13,2025-05-26 21:20:01,2025-05-27 00:17:37,P3 - Medium,Infrastructure,Certificate Expiry,Cloud & Infrastructure,Tanvi Kulkarni,Resolved,0,5.0,6.99,Met,Duplicate ticket_id
+INC-00702,,2025-08-19 11:19:44,2025-08-20 08:31:08,P3 - Medium,Network,LAN Port,Network Operations,Divya Menon,Closed,0,4.0,22.08,Met,Invalid created_timestamp
+INC-03674,2025-04-06 17:01:58,2025-04-06 20:55:58,2025-04-08 04:47:34,P3 - Medium,Software,MS Office,Service Desk L1,Vikram Joshi,Closed,0,1.0,35.76,Breached,Duplicate ticket_id
+INC-03297,2025-08-25 12:54:13,2025-08-25 14:02:01,2025-08-25 03:39:12,P2 - High,Security,Phishing Alert,Cybersecurity SOC,Ritu Malhotra,Closed,0,3.0,-9.25,Breached,Negative time interval
+INC-02901,2025-02-20 18:46:30,2025-02-20 19:05:42,2025-02-21 01:42:18,P1 - Critical,Software,ERP Client,Service Desk L1,Karan Sharma,Closed,0,4.0,6.93,Breached,Duplicate ticket_id
+INC-04539,2025-07-05 10:45:14,2025-07-05 17:53:38,2025-07-06 04:02:38,P4 - Low,Database,Query Timeout,Database Administration,Shreya Chatterjee,Resolved,1,3.0,17.29,Met,Duplicate ticket_id
+INC-04368,2025-02-21 03:29:28,2025-02-21 03:46:52,2025-02-21 02:25:42,P2 - High,Hardware,Peripherals,Endpoint Engineering,Sneha Iyer,Resolved,2,1.0,-1.06,Breached,Negative time interval
+INC-04563,2025-03-19 08:20:30,2025-03-20 05:46:54,2025-03-19 06:00:50,P4 - Low,Access Management,MFA Token,IAM & Access Team,Meera Krishnan,Closed,0,4.0,-2.33,Met,Negative time interval
+INC-03867,2025-07-01 16:25:05,2025-07-01 16:49:05,2025-07-01 18:59:53,P1 - Critical,Email,Shared Mailbox,Service Desk L1,Neha Verma,Resolved,0,5.0,2.58,Met,Duplicate ticket_id
+INC-01698,2025-03-01 17:01:20,2025-03-01 19:06:44,2025-03-02 20:55:20,P3 - Medium,Database,Connection Pool,Database Administration,Manish Kulkarni,Closed,0,3.0,27.9,Breached,Duplicate ticket_id
+INC-01229,2025-05-30 20:14:18,2025-05-30 20:29:54,2025-05-30 15:20:20,P1 - Critical,Network,Proxy Timeout,Network Operations,Divya Menon,Closed,0,3.0,-4.9,Breached,Negative time interval
+INC-03320,2025-06-21 02:48:24,2025-06-21 08:54:24,2025-06-21 19:13:00,P4 - Low,Software,OS Patch,Service Desk L1,Karan Sharma,Closed,0,3.0,16.41,Met,Duplicate ticket_id
+INC-02922,2025-05-16 11:35:07,2025-05-16 12:03:19,2025-05-16 18:10:31,P2 - High,Access Management,Password Reset,IAM & Access Team,Meera Krishnan,Closed,0,4.0,6.59,Met,Duplicate ticket_id
+INC-02813,2025-07-15 10:28:48,2025-07-15 15:29:24,2025-07-16 00:57:00,P3 - Medium,Hardware,Docking Station,Endpoint Engineering,Aarav Mehta,Closed,0,4.0,14.47,Met,Duplicate ticket_id
+INC-00009,2025-06-18 14:02:40,2025-06-18 15:06:16,2025-06-19 12:20:04,P2 - High,Hardware,Monitor,Endpoint Engineering,Priya Nair,Closed,2,2.0,22.29,Breached,Duplicate ticket_id
+INC-04902,2025-08-18 16:37:24,2025-08-18 19:42:48,2025-08-18 21:09:48,P3 - Medium,Software,ERP Client,Service Desk L1,Ananya Rao,Resolved,0,3.0,4.54,Met,Duplicate ticket_id
+INC-00682,2025-01-29 17:32:12,2025-01-29 18:44:48,2025-01-30 09:39:24,P2 - High,Network,Wi-Fi Drop,Network Operations,Siddharth Bose,Closed,0,2.0,16.12,Breached,Duplicate ticket_id
+INC-04041,2025-07-13 08:53:41,2025-07-13 09:38:05,2025-07-13 14:02:05,HIGH,Software,ERP Client,Service Desk L1,Vikram Joshi,Closed,0,5.0,5.14,Met,Duplicate ticket_id
+INC-04039,2025-06-16 08:09:24,2025-06-16 20:47:12,2025-06-17 05:54:24,P4 - Low,Network,LAN Port,Network Operations,Divya Menon,Resolved,0,3.0,21.75,Met,Duplicate ticket_id
+INC-00059,2025-09-05 12:02:15,2025-09-05 12:13:39,2025-09-05 07:23:00,P3 - Medium,Security,Privilege Escalation,Cybersecurity SOC,Kabir Bhatia,Closed,1,2.0,-4.65,Met,Negative time interval
+INC-04711,2025-03-26 07:42:27,2025-03-26 12:08:51,2025-03-26 15:31:03,P3 - Medium,Infrastructure,Storage Full,Cloud & Infrastructure,Harsh Vardhan,Closed,0,5.0,7.81,Met,Duplicate ticket_id
+INC-00049,2025-13-45 99:00:00,2025-12-02 20:41:15,2025-12-06 16:37:39,P4 - Low,Hardware,Docking Station,Endpoint Engineering,Aarav Mehta,Closed,0,4.0,102.79,Breached,Invalid created_timestamp
+INC-03286,2025-05-06 19:55:35,2025-05-07 22:36:59,2025-05-09 12:20:11,P4 - Low,Network,VPN Disconnect,Network Operations,Arjun Kapoor,Resolved,0,,64.41,Met,Duplicate ticket_id
+INC-03648,2025-12-20 02:04:58,2025-12-20 02:36:46,2025-12-20 21:36:10,P3 - Medium,Software,ERP Client,Service Desk L1,Ananya Rao,Closed,0,4.0,19.52,Met,Duplicate ticket_id
+INC-05036,2025-10-27 08:25:30,2025-10-27 11:41:42,2025-10-28 01:50:06,P4 - Low,Security,Endpoint Quarantine,Cybersecurity SOC,Kabir Bhatia,Resolved,0,,17.41,Met,Duplicate ticket_id
+INC-01892,2025-06-28 23:29:37,2025-06-29 00:29:37,,P2 - High,Hardware,Printer,Endpoint Engineering,Priya Nair,Pending User,0,,,Pending,Duplicate ticket_id
+INC-04239,2025-10-07 07:55:24,2025-10-07 08:18:48,2025-10-07 18:04:24,P1 - Critical,Email,Calendar Sharing,Service Desk L1,Karan Sharma,Resolved,0,2.0,10.15,Breached,Duplicate ticket_id
+INC-04657,,2025-05-23 16:03:12,2025-05-23 22:39:48,P2 - High,Network,DNS Error,Network Operations,Divya Menon,Resolved,0,5.0,7.22,Met,Invalid created_timestamp
+INC-02532,2025-04-29 22:22:28,2025-04-29 23:30:52,2025-04-30 08:05:04,P3 - Medium,Software,MS Office,Service Desk L1,Neha Verma,Closed,0,4.0,9.71,Met,Duplicate ticket_id
+INC-01919,2025-03-13 08:05:38,2025-03-13 09:36:50,,P2 - High,Software,OS Patch,Service Desk L1,Karan Sharma,In Progress,0,,,Pending,Duplicate ticket_id
+INC-00158,2025-11-09 10:08:54,2025-11-09 10:50:18,2025-11-09 14:02:18,P3 - Medium,Access Management,MFA Token,IAM & Access Team,Meera Krishnan,Resolved,0,4.0,3.89,Met,Duplicate ticket_id
+INC-02733,2025-04-20 08:08:18,2025-04-20 09:35:54,INVALID_DATE,P2 - High,Database,Backup Failure,Database Administration,Manish Kulkarni,Closed,0,4.0,2.37,Met,Invalid resolved_timestamp
+INC-05124,2025-12-25 10:49:38,2025-12-25 11:03:26,2025-12-25 12:57:26,P2 - High,Hardware,Printer,Endpoint Engineering,Sneha Iyer,Closed,0,5.0,2.13,Met,Duplicate ticket_id
+INC-01651,2025-04-22 05:06:46,2025-04-22 05:51:10,2025-04-22 10:09:46,P3 - Medium,Database,Connection Pool,Database Administration,Manish Kulkarni,Closed,0,5.0,5.05,Met,Duplicate ticket_id
+INC-02903,2025-10-04 15:57:46,2025-10-05 10:19:22,2025-10-06 16:55:58,P4 - Low,Software,License Error,Service Desk L1,Vikram Joshi,Resolved,0,5.0,48.97,Met,Duplicate ticket_id
+INC-00638,2025-07-16 13:12:15,2025-07-16 16:12:51,2025-07-16 09:37:28,P4 - Low,Email,Outlook Sync,Service Desk L1,Pooja Bansal,Resolved,0,3.0,-3.58,Met,Negative time interval
+INC-01133,2025-06-13 18:59:58,2025-06-13 20:47:58,2025/99/01,P3 - Medium,Software,OS Patch,Service Desk L1,Vikram Joshi,Resolved,1,2.0,10.76,Met,Invalid resolved_timestamp
+INC-02259,2025-04-15 16:40:52,2025-04-15 21:15:04,2025-04-15 09:46:14,P3 - Medium,Infrastructure,Storage Full,Cloud & Infrastructure,Harsh Vardhan,Resolved,0,5.0,-6.91,Met,Negative time interval
+INC-00655,2025-05-25 21:55:46,2025-05-26 02:23:22,2025-05-28 01:02:58,P4 - Low,Email,Shared Mailbox,Service Desk L1,Karan Sharma,Resolved,0,5.0,51.12,Met,Duplicate ticket_id
+INC-01438,2025-02-02 15:39:59,2025-02-02 17:01:35,2025-02-04 02:02:11,P3 - Medium,Hardware,Printer,Endpoint Engineering,Priya Nair,Closed,2,2.0,34.37,Breached,Duplicate ticket_id
+INC-03221,2025-09-17 02:17:31,2025-09-17 02:44:31,2025-09-17 06:51:43,P2 - High,Email,Calendar Sharing,Service Desk L1,Pooja Bansal,Closed,0,4.0,4.57,Met,Duplicate ticket_id
+INC-01993,2025-05-07 23:17:32,2025-05-08 01:39:44,2025-05-08 09:01:20,P3 - Medium,Hardware,Printer,Endpoint Engineering,Priya Nair,Resolved,0,4.0,9.73,Met,Duplicate ticket_id
+INC-03809,2025-12-12 12:00:25,2025-12-12 12:26:49,2025-12-13 00:37:37,P3 - Medium,Software,Browser Issue,Service Desk L1,Vikram Joshi,Resolved,1,4.0,12.62,Met,Duplicate ticket_id
+INC-00502,2025-04-01 11:39:34,2025-04-01 12:22:46,INVALID_DATE,P3 - Medium,Network,LAN Port,Network Operations,Arjun Kapoor,Closed,0,4.0,16.24,Met,Duplicate ticket_id
+INC-04719,2025-03-26 00:45:43,2025-03-26 06:00:43,INVALID_DATE,P3 - Medium,Hardware,Laptop,Endpoint Engineering,Aarav Mehta,Closed,0,4.0,18.35,Met,Invalid resolved_timestamp
+INC-00079,2025-05-02 09:35:37,2025-05-02 09:59:01,2025-05-02 01:20:23,P3 - Medium,Infrastructure,Load Balancer,Cloud & Infrastructure,Deepak Pillai,Resolved,0,5.0,-8.25,Met,Negative time interval
+INC-02349,2025-12-30 09:25:09,2025-12-30 20:16:45,2026-01-01 11:28:09,P4 - Low,Network,VPN Disconnect,Network Operations,Siddharth Bose,Resolved,0,5.0,50.05,Met,Duplicate ticket_id
+INC-01781,2025-02-13 17:02:46,2025-02-13 18:10:34,2025-02-15 21:35:46,P3 - Medium,Software,MS Office,Service Desk L1,Karan Sharma,Resolved,3,4.0,52.55,Breached,Duplicate ticket_id
+INC-01961,2025-04-11 16:31:29,2025-04-11 18:28:29,INVALID_DATE,P3 - Medium,Software,Browser Issue,Service Desk L1,Ananya Rao,Closed,0,4.0,13.12,Met,Invalid resolved_timestamp
+INC-03572,2025-04-13 15:49:27,2025-04-13 21:31:27,,P4 - Low,Network,LAN Port,Network Operations,Divya Menon,In Progress,0,,,Pending,Duplicate ticket_id
+INC-04852,2025-01-19 10:07:26,2025-01-19 16:21:50,2025-01-22 01:01:26,P4 - Low,Access Management,MFA Token,IAM & Access Team,Nikhil Tiwari,Resolved,1,1.0,62.9,Met,Duplicate ticket_id
+INC-02824,2025-07-03 17:50:59,2025-07-04 06:25:11,INVALID_DATE,P4 - Low,Access Management,MFA Token,IAM & Access Team,Meera Krishnan,Resolved,0,5.0,58.55,Met,Invalid resolved_timestamp
+INC-04422,2025-11-21 09:36:42,2025-11-21 10:00:42,,P1 - Critical,Software,License Error,Service Desk L1,Vikram Joshi,In Progress,0,,,Pending,Duplicate ticket_id
+INC-01873,2025-12-10 10:17:36,2025-12-10 12:21:12,2025-12-11 02:39:12,P3 - Medium,Network,Wi-Fi Drop,Network Operations,Divya Menon,Closed,0,5.0,16.36,Met,Duplicate ticket_id
+INC-04553,2025-07-28 11:18:32,2025-07-28 12:43:08,,P3 - Medium,Email,Spam Filter,Service Desk L1,Neha Verma,Open,0,,,Pending,Duplicate ticket_id
+INC-05111,2025-01-24 11:14:02,2025-01-24 14:48:14,,P2 - High,Infrastructure,Storage Full,Cloud & Infrastructure,Tanvi Kulkarni,Open,0,,,Pending,Duplicate ticket_id
+INC-01481,2025-07-05 17:17:32,2025-07-05 17:55:20,2025-07-05 08:16:17,P3 - Medium,Network,VPN Disconnect,Network Operations,Siddharth Bose,Closed,0,5.0,-9.02,Met,Duplicate ticket_id
+INC-03132,2025-12-29 11:58:35,2025-12-29 12:09:23,2025-12-29 08:00:53,P2 - High,Hardware,Laptop,Endpoint Engineering,Aarav Mehta,Closed,0,5.0,-3.96,Met,Negative time interval
+INC-04542,2025-10-17 15:32:55,2025-10-17 15:58:43,2025-10-17 21:57:31,P3 - Medium,Security,Endpoint Quarantine,Cybersecurity SOC,Kabir Bhatia,Resolved,0,4.0,6.41,Met,Duplicate ticket_id
+INC-04294,2025-10-03 17:57:44,2025-10-03 18:30:08,2025-10-06 03:52:20,P3 - Medium,Software,License Error,Service Desk L1,Vikram Joshi,Resolved,0,1.0,57.91,Breached,Duplicate ticket_id
+INC-05098,2025-03-31 14:39:38,2025-03-31 19:10:50,2025/99/01,P3 - Medium,Hardware,Laptop,Endpoint Engineering,Aarav Mehta,Pending User,0,,,Pending,Invalid resolved_timestamp
+INC-04632,2025-12-21 16:37:36,2025-12-21 21:41:12,2025-12-21 23:23:48,P2 - High,Access Management,MFA Token,IAM & Access Team,Meera Krishnan,Closed,0,5.0,6.77,Met,Duplicate ticket_id
+INC-03211,2025-04-15 18:13:30,2025-04-15 20:09:54,2025-04-16 11:14:06,P3 - Medium,Hardware,Monitor,Endpoint Engineering,Aarav Mehta,Closed,0,5.0,17.01,Met,Duplicate ticket_id
+INC-00969,2025-05-08 18:22:47,2025-05-08 20:29:59,2025-05-08 12:40:46,P3 - Medium,Software,Browser Issue,Service Desk L1,Ananya Rao,Closed,0,5.0,-5.7,Met,Negative time interval
+INC-04088,2025-11-30 23:04:48,2025-12-01 02:00:36,2025-12-01 04:24:36,P3 - Medium,Access Management,SSO Lockout,IAM & Access Team,Meera Krishnan,Closed,0,5.0,5.33,Met,Duplicate ticket_id
+INC-04514,2025-05-23 18:53:15,2025-05-23 19:24:27,,,Hardware,Monitor,Endpoint Engineering,Priya Nair,Resolved,0,5.0,,Met,Duplicate ticket_id
+INC-04641,2025-04-18 17:08:00,2025-04-18 19:15:48,2025-04-19 13:06:48,P3 - Medium,Software,OS Patch,Service Desk L1,Vikram Joshi,Closed,0,3.0,19.98,Met,Duplicate ticket_id
+INC-03108,2025-11-01 08:02:53,2025-11-01 14:12:29,2025-11-03 09:31:05,P3 - Medium,Software,ERP Client,Service Desk L1,Karan Sharma,Closed,2,2.0,49.47,Breached,Duplicate ticket_id
+INC-04877,,2025-07-06 14:31:38,2025-07-08 14:29:50,P4 - Low,Access Management,AD Group Access,IAM & Access Team,Rahul Gupta,Closed,1,3.0,53.29,Met,Invalid created_timestamp
+INC-00678,2025-01-13 04:49:55,2025-01-13 06:28:19,2025-01-14 01:18:07,P4 - Low,Software,ERP Client,Service Desk L1,Karan Sharma,Closed,0,5.0,20.47,Met,Duplicate ticket_id
+INC-00933,2025-03-06 10:16:52,2025-03-06 10:46:52,2025-03-06 22:33:40,P2 - High,Access Management,AD Group Access,IAM & Access Team,Nikhil Tiwari,Closed,0,3.0,12.28,Breached,Duplicate ticket_id
+INC-04744,2025-10-07 12:53:25,2025-10-07 14:35:25,2025-10-09 05:50:25,P4 - Low,Network,Wi-Fi Drop,Network Operations,Siddharth Bose,Closed,0,4.0,40.95,Met,Duplicate ticket_id
+INC-01108,2025-03-21 21:54:16,2025-03-21 23:17:40,2025/99/01,P3 - Medium,Hardware,Monitor,Endpoint Engineering,Aarav Mehta,Closed,1,3.0,5.63,Met,Invalid resolved_timestamp
+INC-02822,2025-07-06 13:38:51,2025-07-06 13:50:15,2025-07-06 11:43:01,P2 - High,Software,ERP Client,Service Desk L1,Karan Sharma,Closed,0,,-1.93,Met,Negative time interval
+INC-02183,2025-06-01 12:05:01,2025-06-01 14:16:25,2025-06-01 16:54:49,P2 - High,Hardware,Laptop,Endpoint Engineering,Priya Nair,Resolved,0,,4.83,Met,Duplicate ticket_id
+INC-00554,2025-02-13 11:25:13,2025-02-13 13:39:01,2025-02-15 03:54:37,P3 - Medium,Email,Shared Mailbox,Service Desk L1,Karan Sharma,Closed,0,2.0,40.49,Breached,Duplicate ticket_id
+INC-01339,2025-04-30 13:30:08,2025-04-30 15:39:08,2025-05-02 14:18:08,P3 - Medium,Access Management,MFA Token,IAM & Access Team,Meera Krishnan,Resolved,0,3.0,48.8,Breached,Duplicate ticket_id
+INC-00486,2025-11-09 09:37:34,2025-11-09 09:51:22,2025-11-09 14:36:22,,Email,Shared Mailbox,Service Desk L1,Karan Sharma,Resolved,0,4.0,4.98,Met,Duplicate ticket_id
+INC-03780,2025-03-01 17:52:51,2025-03-01 18:27:39,2025-03-02 07:30:03,P3 - Medium,Hardware,Laptop,Endpoint Engineering,Sneha Iyer,Closed,0,5.0,13.62,Met,Duplicate ticket_id
+INC-01051,2025-13-45 99:00:00,2025-09-06 17:09:04,2025-09-07 13:34:16,P4 - Low,Security,Endpoint Quarantine,Cybersecurity SOC,Kabir Bhatia,Closed,0,4.0,27.0,Met,Invalid created_timestamp
+INC-03596,,2025-04-27 22:31:31,2025-05-01 17:15:19,P4 - Low,Email,Calendar Sharing,Service Desk L1,Karan Sharma,Closed,2,1.0,97.72,Breached,Invalid created_timestamp
+INC-03956,2025-03-28 13:54:46,2025-03-28 14:13:58,2025-03-28 23:07:58,P3 - Medium,Software,License Error,Service Desk L1,Karan Sharma,Resolved,0,5.0,9.22,Met,Duplicate ticket_id
+INC-04000,2025-05-06 11:15:22,2025-05-06 23:06:22,2025-05-07 16:41:46,P4 - Low,Software,License Error,Service Desk L1,Karan Sharma,Closed,0,4.0,29.44,Met,Duplicate ticket_id
+INC-00731,2025-10-23 11:46:29,2025-10-23 14:59:05,2025-10-23 07:00:59,P3 - Medium,Software,Browser Issue,Service Desk L1,Vikram Joshi,Closed,0,5.0,-4.76,Met,Negative time interval
+INC-02964,2025-13-45 99:00:00,2025-11-06 02:39:24,2025-11-07 06:25:00,P3 - Medium,Software,Browser Issue,Service Desk L1,Karan Sharma,Closed,0,2.0,28.22,Breached,Invalid created_timestamp
+INC-04786,2025-12-05 13:36:14,2025-12-05 14:36:14,2025-12-05 16:24:14,P1 - Critical,Network,LAN Port,Network Operations,Arjun Kapoor,Closed,0,5.0,2.8,Met,Duplicate ticket_id
+INC-00297,2025-09-19 05:50:11,2025-09-19 13:42:59,2025-09-21 20:56:11,P4 - Low,Software,OS Patch,Service Desk L1,Neha Verma,Closed,0,5.0,63.1,Met,Duplicate ticket_id
+INC-02751,2025-01-28 14:36:22,2025-01-28 14:45:58,2025-01-28 17:52:34,P1 - Critical,Database,Query Timeout,Database Administration,Manish Kulkarni,Closed,0,4.0,3.27,Met,Duplicate ticket_id
+INC-02814,2025-04-05 18:13:59,2025-04-05 18:21:11,2025-04-05 22:59:35,P2 - High,Infrastructure,Storage Full,Cloud & Infrastructure,Tanvi Kulkarni,Resolved,1,2.0,4.76,Met,Duplicate ticket_id
+INC-01075,2025-05-19 15:22:57,2025-05-20 00:28:21,2025-05-20 09:28:57,P4 - Low,Network,LAN Port,Network Operations,Arjun Kapoor,Resolved,0,4.0,18.1,Met,Duplicate ticket_id
+INC-04916,2025-12-14 05:05:26,2025-12-14 07:29:26,2025-12-14 13:16:50,P3 - Medium,Access Management,SSO Lockout,IAM & Access Team,Meera Krishnan,Closed,0,3.0,8.19,Met,Duplicate ticket_id
+INC-03630,2025-07-02 03:44:34,2025-07-02 05:02:34,2025-07-01 18:10:56,P3 - Medium,Infrastructure,Load Balancer,Cloud & Infrastructure,Tanvi Kulkarni,Resolved,0,5.0,-9.56,Met,Negative time interval
+INC-04678,2025-07-20 15:54:20,2025-07-20 16:04:32,2025-07-20 18:08:08,P1 - Critical,Email,Shared Mailbox,Service Desk L1,Neha Verma,Closed,0,4.0,2.23,Met,Duplicate ticket_id
+INC-04129,2025-08-16 15:14:54,2025-08-16 16:12:30,2025-08-17 06:37:06,P2 - High,Software,OS Patch,Service Desk L1,Vikram Joshi,Closed,0,2.0,15.37,Breached,Duplicate ticket_id
+INC-00228,2025-02-07 09:05:21,2025-02-07 09:46:45,2025-02-07 13:12:33,P2 - High,Access Management,Password Reset,IAM & Access Team,Meera Krishnan,Closed,0,4.0,4.12,Met,Duplicate ticket_id
+INC-04884,,2025-08-14 10:09:29,2025-08-14 12:26:17,P2 - High,Email,Outlook Sync,Service Desk L1,Karan Sharma,Closed,0,5.0,2.47,Met,Invalid created_timestamp
+INC-04447,2025-09-29 10:05:16,2025-09-29 10:23:16,,P1 - Critical,Security,Privilege Escalation,Cybersecurity SOC,Aditya Saxena,In Progress,0,,,Pending,Duplicate ticket_id
+INC-03887,2025-03-17 18:53:39,2025-03-17 23:48:15,2025-03-18 09:03:51,P3 - Medium,Infrastructure,Storage Full,Cloud & Infrastructure,Deepak Pillai,Closed,1,3.0,14.17,Met,Duplicate ticket_id
+INC-04419,2025-06-11 17:05:51,2025-06-11 17:17:51,2025-06-11 17:40:39,P1 - Critical,Database,Backup Failure,Database Administration,Shreya Chatterjee,Closed,0,4.0,0.58,Met,Duplicate ticket_id
+INC-00291,2025-05-05 03:37:02,2025-05-05 04:13:02,2025-05-05 15:42:26,P3 - Medium,Hardware,Printer,Endpoint Engineering,Aarav Mehta,Closed,0,5.0,12.09,Met,Duplicate ticket_id
+INC-02152,2025-10-28 10:15:22,2025-10-28 10:49:34,2025-10-28 00:33:55,P3 - Medium,Access Management,MFA Token,IAM & Access Team,Nikhil Tiwari,Closed,0,5.0,-9.69,Met,Negative time interval
+INC-03351,2025-08-25 10:39:17,2025-08-25 11:00:53,2025-08-26 04:48:53,P3 - Medium,Hardware,Printer,Endpoint Engineering,Sneha Iyer,Closed,0,3.0,18.16,Met,Duplicate ticket_id
+INC-02622,2025-13-45 99:00:00,2025-09-06 14:51:02,2025-09-08 03:09:38,P4 - Low,Database,Backup Failure,Database Administration,Shreya Chatterjee,Closed,0,4.0,64.2,Met,Invalid created_timestamp
+INC-00024,2025-06-16 09:33:48,2025-06-16 10:09:48,2025-06-16 12:54:12,P1 - Critical,Software,License Error,Service Desk L1,Karan Sharma,Closed,0,5.0,3.34,Met,Duplicate ticket_id
+INC-00839,2025-04-16 13:03:38,2025-04-16 16:15:02,,P3 - Medium,Access Management,AD Group Access,IAM & Access Team,Nikhil Tiwari,In Progress,0,,,Pending,Duplicate ticket_id
+INC-04968,2025-09-22 08:11:53,2025-09-22 23:38:17,2025-09-23 08:30:29,P4 - Low,Database,Query Timeout,Database Administration,Varun Desai,Closed,0,4.0,24.31,Met,Duplicate ticket_id
+INC-00672,2025-07-10 16:46:46,2025-07-11 01:10:46,2025-07-10 11:56:55,P4 - Low,Hardware,Docking Station,Endpoint Engineering,Aarav Mehta,Closed,0,5.0,-4.83,Met,Negative time interval
+INC-02276,2025-03-02 13:15:33,2025-03-02 13:35:57,2025-03-02 18:25:45,P2 - High,Access Management,MFA Token,IAM & Access Team,Rahul Gupta,Resolved,0,5.0,5.17,Met,Duplicate ticket_id
+INC-01720,2025-06-09 15:50:37,2025-06-09 18:11:37,2025-06-09 10:58:43,P3 - Medium,Hardware,Docking Station,Endpoint Engineering,Aarav Mehta,Closed,0,,-4.86,Met,Negative time interval
+INC-02833,2025-06-17 07:35:00,2025-06-17 08:11:36,2025-06-17 06:19:23,P3 - Medium,Hardware,Peripherals,Endpoint Engineering,Aarav Mehta,Resolved,0,4.0,-1.26,Breached,Negative time interval
+INC-02815,2025-03-05 16:15:25,2025-03-05 18:47:13,INVALID_DATE,P3 - Medium,Security,Phishing Alert,Cybersecurity SOC,Aditya Saxena,Closed,1,1.0,5.35,Met,Invalid resolved_timestamp
+INC-00473,2025-08-29 18:39:20,2025-08-29 19:03:20,2025-08-29 21:33:56,P1 - Critical,Software,License Error,Service Desk L1,Neha Verma,Resolved,0,4.0,2.91,Met,Duplicate ticket_id
+INC-02219,2025-04-10 08:58:22,2025-04-10 13:07:22,2025-04-12 04:07:22,P4 - Low,Infrastructure,Storage Full,Cloud & Infrastructure,Deepak Pillai,Resolved,0,3.0,43.15,Met,Duplicate ticket_id
+INC-01533,2025-08-18 15:51:35,2025-08-19 12:07:47,2025-08-19 12:16:47,P4 - Low,Network,LAN Port,Network Operations,Divya Menon,Closed,0,4.0,20.42,Met,Duplicate ticket_id
+INC-03975,2025-12-09 12:23:40,2025-12-09 13:03:16,2025-12-09 06:42:26,P3 - Medium,Software,License Error,Service Desk L1,Neha Verma,Resolved,0,5.0,-5.69,Met,Negative time interval
+INC-04267,2025-03-07 17:14:08,2025-03-07 17:27:20,,P4 - Low,Network,DNS Error,Network Operations,Divya Menon,In Progress,0,,,Pending,Duplicate ticket_id
+INC-04980,2025-10-19 08:30:18,2025-10-19 09:05:42,2025-10-19 09:42:54,P2 - High,Access Management,Password Reset,IAM & Access Team,Nikhil Tiwari,Resolved,0,,1.21,Met,Duplicate ticket_id
+INC-00336,2025-03-17 11:48:11,2025-03-17 12:06:47,2025-03-17 04:11:58,P1 - Critical,Network,VPN Disconnect,Network Operations,Divya Menon,Closed,2,4.0,-7.6,Breached,Negative time interval
+INC-02295,2025-10-25 14:23:55,2025-10-25 14:57:31,2025-10-25 06:28:50,P2 - High,Database,Schema Lock,Database Administration,Shreya Chatterjee,Resolved,0,4.0,-7.92,Met,Negative time interval
+INC-02369,2025-13-45 99:00:00,2025-12-21 10:11:33,2025-12-23 12:40:57,P3 - Medium,Hardware,Peripherals,Endpoint Engineering,Sneha Iyer,Closed,0,3.0,51.22,Breached,Invalid created_timestamp
+INC-04551,2025-02-26 18:52:02,2025-02-26 19:31:02,2025-02-27 08:42:26,P3 - Medium,Hardware,Laptop,Endpoint Engineering,Rohan Kulkarni,Closed,0,4.0,13.84,Met,Duplicate ticket_id
+INC-01818,2025-02-04 18:41:21,2025-02-04 18:58:09,2025-02-04 23:23:57,P3 - Medium,Database,Query Timeout,Database Administration,Shreya Chatterjee,Closed,0,5.0,4.71,Met,Duplicate ticket_id
+INC-00302,2025-06-06 14:43:37,2025-06-06 15:04:37,2025/99/01,P3 - Medium,Network,DNS Error,Network Operations,Divya Menon,Resolved,0,4.0,17.44,Met,Invalid resolved_timestamp
+INC-01870,2025-03-04 08:58:44,2025-03-04 12:03:32,2025-03-04 18:33:32,P3 - Medium,Access Management,SSO Lockout,IAM & Access Team,Meera Krishnan,Resolved,0,4.0,9.58,Met,Duplicate ticket_id
+INC-04032,2025-09-13 18:02:28,2025-09-13 18:09:04,2025-09-13 22:40:16,P2 - High,Software,ERP Client,Service Desk L1,Vikram Joshi,Resolved,0,5.0,4.63,Met,Duplicate ticket_id
+INC-02216,2025-08-30 08:55:19,2025-08-30 09:12:43,2025-08-30 16:45:43,P1 - Critical,Infrastructure,Certificate Expiry,Cloud & Infrastructure,Deepak Pillai,Closed,0,2.0,7.84,Breached,Duplicate ticket_id
+INC-00469,2025-12-07 11:27:18,2025-12-07 12:08:42,2025-12-08 06:21:54,P3 - Medium,Hardware,Printer,Endpoint Engineering,Rohan Kulkarni,Closed,0,5.0,18.91,Met,Duplicate ticket_id
+INC-02701,2025-09-11 01:25:37,2025-09-11 05:06:25,2025-09-13 02:22:37,P3 - Medium,Access Management,SSO Lockout,IAM & Access Team,Meera Krishnan,Closed,0,4.0,48.95,Breached,Duplicate ticket_id
+INC-01243,2025-12-31 01:17:54,2025-12-31 04:11:54,2025-12-31 12:37:06,P3 - Medium,Network,LAN Port,Network Operations,Divya Menon,Closed,1,1.0,11.32,Met,Duplicate ticket_id
+INC-01535,2025-06-29 14:56:57,2025-06-29 15:25:09,2025-06-30 01:56:21,P3 - Medium,Network,VPN Disconnect,Network Operations,Siddharth Bose,Resolved,0,5.0,10.99,Met,Duplicate ticket_id
+INC-00927,2025-07-07 21:46:19,2025-07-08 01:03:43,2025-07-08 06:06:07,P3 - Medium,Database,Connection Pool,Database Administration,Manish Kulkarni,Closed,0,4.0,8.33,Met,Duplicate ticket_id
+INC-03662,2025-09-03 18:11:49,2025-09-03 18:21:25,,P1 - Critical,Security,USB Policy,Cybersecurity SOC,Aditya Saxena,In Progress,0,,,Pending,Duplicate ticket_id
+INC-04030,,2025-04-09 19:07:50,2025-04-11 16:33:38,P4 - Low,Infrastructure,Storage Full,Cloud & Infrastructure,Tanvi Kulkarni,Closed,0,4.0,46.91,Met,Invalid created_timestamp
+INC-00241,2025-11-02 16:28:45,2025-11-02 18:22:09,2025-11-02 18:31:09,P2 - High,Software,License Error,Service Desk L1,Karan Sharma,Resolved,0,5.0,2.04,Met,Duplicate ticket_id
+INC-03085,2025-02-14 10:29:50,2025-02-14 11:07:02,2025-02-14 18:08:50,P3 - Medium,Database,Connection Pool,Database Administration,Varun Desai,Resolved,0,5.0,7.65,Met,Duplicate ticket_id
+INC-04930,2025-04-02 12:17:12,2025-04-02 12:43:00,2025-04-03 07:26:12,P3 - Medium,Security,Endpoint Quarantine,Cybersecurity SOC,Aditya Saxena,Closed,0,,19.15,Met,Duplicate ticket_id
+INC-05075,2025-07-31 08:46:15,2025-07-31 11:43:51,,P3 - Medium,Network,LAN Port,Network Operations,Arjun Kapoor,Open,2,,,Pending,Duplicate ticket_id
+INC-01982,2025-08-06 16:39:51,2025-08-06 19:08:03,2025-08-06 07:55:48,P3 - Medium,Network,Wi-Fi Drop,Network Operations,Siddharth Bose,Closed,0,5.0,-8.73,Met,Negative time interval
+INC-04056,2025-04-02 15:55:38,2025-04-02 16:16:38,2025-04-02 17:25:02,P2 - High,Network,LAN Port,Network Operations,Siddharth Bose,Closed,0,5.0,1.49,Met,Duplicate ticket_id
+INC-04836,2025-08-05 12:02:22,2025-08-05 13:04:46,2025-08-05 17:22:46,P3 - Medium,Email,Outlook Sync,Service Desk L1,Neha Verma,Closed,0,5.0,5.34,Met,Duplicate ticket_id

@@ -1,0 +1,10 @@
+metric_name,issue_category,record_count,handling_action,severity,total_raw_records,pct_of_raw
+Duplicate Tickets,Completeness & Uniqueness,120,Quarantined (kept first occurrence),High,5370,2.23
+Invalid Created Timestamps,Validity,15,Quarantined from SLA calculations,High,5370,0.28
+Invalid Resolved Timestamps,Validity,16,Quarantined from SLA calculations,High,5370,0.3
+Negative Time Intervals,Consistency,36,Quarantined to protect average MTTR,High,5370,0.67
+Missing Categories,Completeness,60,Imputed as 'Uncategorized' and flagged,Medium,5370,1.12
+Missing Priorities,Completeness,52,Defaulted to 'P3 - Medium' and flagged,Medium,5370,0.97
+Missing Resolution TS (Closed/Resolved),Consistency,43,Treated as unresolved (NULL resolution time),Medium,5370,0.8
+Reopened Tickets,Operational Quality,684,Retained using final resolution timestamp,Info,5370,12.74
+Unresolved / Open Tickets,Operational State,626,Excluded from MTTR; tracked via ticket age,Info,5370,11.66

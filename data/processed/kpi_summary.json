@@ -1,0 +1,378 @@
+{
+  "overview": {
+    "total_tickets": 5185,
+    "resolved_tickets": 4559,
+    "open_tickets": 626,
+    "overdue_open_tickets": 624,
+    "reopened_tickets": 684,
+    "weekend_tickets": 1455,
+    "avg_resolution_hours": 23.06,
+    "median_resolution_hours": 14.17,
+    "avg_open_ticket_age_hours": 4355.21,
+    "sla_met_count": 3694,
+    "sla_breached_count": 865,
+    "sla_compliance_pct": 81.03,
+    "sla_breach_pct": 18.97,
+    "avg_csat": 3.87
+  },
+  "by_priority": [
+    {
+      "priority": "P3 - Medium",
+      "total_tickets": 2345,
+      "resolved_tickets": 2044,
+      "open_tickets": 301,
+      "avg_resolution_hours": 18.81,
+      "sla_met_count": 1652,
+      "sla_breached_count": 392,
+      "sla_compliance_pct": 80.82,
+      "sla_breach_pct": 19.18
+    },
+    {
+      "priority": "P4 - Low",
+      "total_tickets": 1309,
+      "resolved_tickets": 1170,
+      "open_tickets": 139,
+      "avg_resolution_hours": 50.01,
+      "sla_met_count": 1020,
+      "sla_breached_count": 150,
+      "sla_compliance_pct": 87.18,
+      "sla_breach_pct": 12.82
+    },
+    {
+      "priority": "P2 - High",
+      "total_tickets": 1137,
+      "resolved_tickets": 1002,
+      "open_tickets": 135,
+      "avg_resolution_hours": 6.66,
+      "sla_met_count": 786,
+      "sla_breached_count": 216,
+      "sla_compliance_pct": 78.44,
+      "sla_breach_pct": 21.56
+    },
+    {
+      "priority": "P1 - Critical",
+      "total_tickets": 394,
+      "resolved_tickets": 343,
+      "open_tickets": 51,
+      "avg_resolution_hours": 4.37,
+      "sla_met_count": 236,
+      "sla_breached_count": 107,
+      "sla_compliance_pct": 68.8,
+      "sla_breach_pct": 31.2
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Software",
+      "total_tickets": 1155,
+      "resolved_tickets": 1002,
+      "open_tickets": 153,
+      "avg_resolution_hours": 23.51,
+      "sla_met_count": 811,
+      "sla_breached_count": 191,
+      "sla_compliance_pct": 80.94,
+      "sla_breach_pct": 19.06
+    },
+    {
+      "category": "Access Management",
+      "total_tickets": 904,
+      "resolved_tickets": 792,
+      "open_tickets": 112,
+      "avg_resolution_hours": 23.15,
+      "sla_met_count": 634,
+      "sla_breached_count": 158,
+      "sla_compliance_pct": 80.05,
+      "sla_breach_pct": 19.95
+    },
+    {
+      "category": "Hardware",
+      "total_tickets": 760,
+      "resolved_tickets": 661,
+      "open_tickets": 99,
+      "avg_resolution_hours": 22.7,
+      "sla_met_count": 544,
+      "sla_breached_count": 117,
+      "sla_compliance_pct": 82.3,
+      "sla_breach_pct": 17.7
+    },
+    {
+      "category": "Network",
+      "total_tickets": 739,
+      "resolved_tickets": 667,
+      "open_tickets": 72,
+      "avg_resolution_hours": 23.33,
+      "sla_met_count": 551,
+      "sla_breached_count": 116,
+      "sla_compliance_pct": 82.61,
+      "sla_breach_pct": 17.39
+    },
+    {
+      "category": "Email",
+      "total_tickets": 579,
+      "resolved_tickets": 516,
+      "open_tickets": 63,
+      "avg_resolution_hours": 22.25,
+      "sla_met_count": 406,
+      "sla_breached_count": 110,
+      "sla_compliance_pct": 78.68,
+      "sla_breach_pct": 21.32
+    },
+    {
+      "category": "Security",
+      "total_tickets": 365,
+      "resolved_tickets": 308,
+      "open_tickets": 57,
+      "avg_resolution_hours": 21.17,
+      "sla_met_count": 248,
+      "sla_breached_count": 60,
+      "sla_compliance_pct": 80.52,
+      "sla_breach_pct": 19.48
+    },
+    {
+      "category": "Infrastructure",
+      "total_tickets": 329,
+      "resolved_tickets": 287,
+      "open_tickets": 42,
+      "avg_resolution_hours": 21.35,
+      "sla_met_count": 232,
+      "sla_breached_count": 55,
+      "sla_compliance_pct": 80.84,
+      "sla_breach_pct": 19.16
+    },
+    {
+      "category": "Database",
+      "total_tickets": 294,
+      "resolved_tickets": 268,
+      "open_tickets": 26,
+      "avg_resolution_hours": 25.68,
+      "sla_met_count": 222,
+      "sla_breached_count": 46,
+      "sla_compliance_pct": 82.84,
+      "sla_breach_pct": 17.16
+    },
+    {
+      "category": "Uncategorized",
+      "total_tickets": 60,
+      "resolved_tickets": 58,
+      "open_tickets": 2,
+      "avg_resolution_hours": 28.83,
+      "sla_met_count": 46,
+      "sla_breached_count": 12,
+      "sla_compliance_pct": 79.31,
+      "sla_breach_pct": 20.69
+    }
+  ],
+  "by_team": [
+    {
+      "assigned_team": "Service Desk L1",
+      "total_tickets": 1754,
+      "resolved_tickets": 1537,
+      "open_tickets": 217,
+      "avg_resolution_hours": 23.06,
+      "sla_met_count": 1233,
+      "sla_breached_count": 304,
+      "sla_compliance_pct": 80.22,
+      "sla_breach_pct": 19.78
+    },
+    {
+      "assigned_team": "IAM & Access Team",
+      "total_tickets": 914,
+      "resolved_tickets": 802,
+      "open_tickets": 112,
+      "avg_resolution_hours": 23.05,
+      "sla_met_count": 643,
+      "sla_breached_count": 159,
+      "sla_compliance_pct": 80.17,
+      "sla_breach_pct": 19.83
+    },
+    {
+      "assigned_team": "Endpoint Engineering",
+      "total_tickets": 773,
+      "resolved_tickets": 674,
+      "open_tickets": 99,
+      "avg_resolution_hours": 23.3,
+      "sla_met_count": 552,
+      "sla_breached_count": 122,
+      "sla_compliance_pct": 81.9,
+      "sla_breach_pct": 18.1
+    },
+    {
+      "assigned_team": "Network Operations",
+      "total_tickets": 746,
+      "resolved_tickets": 673,
+      "open_tickets": 73,
+      "avg_resolution_hours": 23.46,
+      "sla_met_count": 555,
+      "sla_breached_count": 118,
+      "sla_compliance_pct": 82.47,
+      "sla_breach_pct": 17.53
+    },
+    {
+      "assigned_team": "Cybersecurity SOC",
+      "total_tickets": 367,
+      "resolved_tickets": 310,
+      "open_tickets": 57,
+      "avg_resolution_hours": 21.14,
+      "sla_met_count": 250,
+      "sla_breached_count": 60,
+      "sla_compliance_pct": 80.65,
+      "sla_breach_pct": 19.35
+    },
+    {
+      "assigned_team": "Cloud & Infrastructure",
+      "total_tickets": 335,
+      "resolved_tickets": 293,
+      "open_tickets": 42,
+      "avg_resolution_hours": 21.28,
+      "sla_met_count": 237,
+      "sla_breached_count": 56,
+      "sla_compliance_pct": 80.89,
+      "sla_breach_pct": 19.11
+    },
+    {
+      "assigned_team": "Database Administration",
+      "total_tickets": 296,
+      "resolved_tickets": 270,
+      "open_tickets": 26,
+      "avg_resolution_hours": 25.64,
+      "sla_met_count": 224,
+      "sla_breached_count": 46,
+      "sla_compliance_pct": 82.96,
+      "sla_breach_pct": 17.04
+    }
+  ],
+  "by_month": [
+    {
+      "year_month": "2025-01",
+      "total_tickets": 436,
+      "resolved_tickets": 386,
+      "open_tickets": 50,
+      "avg_resolution_hours": 22.54,
+      "sla_met_count": 316,
+      "sla_breached_count": 70,
+      "sla_compliance_pct": 81.87,
+      "sla_breach_pct": 18.13
+    },
+    {
+      "year_month": "2025-02",
+      "total_tickets": 405,
+      "resolved_tickets": 351,
+      "open_tickets": 54,
+      "avg_resolution_hours": 24.79,
+      "sla_met_count": 277,
+      "sla_breached_count": 74,
+      "sla_compliance_pct": 78.92,
+      "sla_breach_pct": 21.08
+    },
+    {
+      "year_month": "2025-03",
+      "total_tickets": 388,
+      "resolved_tickets": 337,
+      "open_tickets": 51,
+      "avg_resolution_hours": 20.73,
+      "sla_met_count": 275,
+      "sla_breached_count": 62,
+      "sla_compliance_pct": 81.6,
+      "sla_breach_pct": 18.4
+    },
+    {
+      "year_month": "2025-04",
+      "total_tickets": 457,
+      "resolved_tickets": 406,
+      "open_tickets": 51,
+      "avg_resolution_hours": 25.68,
+      "sla_met_count": 320,
+      "sla_breached_count": 86,
+      "sla_compliance_pct": 78.82,
+      "sla_breach_pct": 21.18
+    },
+    {
+      "year_month": "2025-05",
+      "total_tickets": 430,
+      "resolved_tickets": 387,
+      "open_tickets": 43,
+      "avg_resolution_hours": 22.52,
+      "sla_met_count": 312,
+      "sla_breached_count": 75,
+      "sla_compliance_pct": 80.62,
+      "sla_breach_pct": 19.38
+    },
+    {
+      "year_month": "2025-06",
+      "total_tickets": 404,
+      "resolved_tickets": 351,
+      "open_tickets": 53,
+      "avg_resolution_hours": 24.39,
+      "sla_met_count": 276,
+      "sla_breached_count": 75,
+      "sla_compliance_pct": 78.63,
+      "sla_breach_pct": 21.37
+    },
+    {
+      "year_month": "2025-07",
+      "total_tickets": 458,
+      "resolved_tickets": 405,
+      "open_tickets": 53,
+      "avg_resolution_hours": 24.4,
+      "sla_met_count": 325,
+      "sla_breached_count": 80,
+      "sla_compliance_pct": 80.25,
+      "sla_breach_pct": 19.75
+    },
+    {
+      "year_month": "2025-08",
+      "total_tickets": 477,
+      "resolved_tickets": 420,
+      "open_tickets": 57,
+      "avg_resolution_hours": 21.52,
+      "sla_met_count": 339,
+      "sla_breached_count": 81,
+      "sla_compliance_pct": 80.71,
+      "sla_breach_pct": 19.29
+    },
+    {
+      "year_month": "2025-09",
+      "total_tickets": 420,
+      "resolved_tickets": 362,
+      "open_tickets": 58,
+      "avg_resolution_hours": 20.41,
+      "sla_met_count": 310,
+      "sla_breached_count": 52,
+      "sla_compliance_pct": 85.64,
+      "sla_breach_pct": 14.36
+    },
+    {
+      "year_month": "2025-10",
+      "total_tickets": 457,
+      "resolved_tickets": 407,
+      "open_tickets": 50,
+      "avg_resolution_hours": 23.24,
+      "sla_met_count": 347,
+      "sla_breached_count": 60,
+      "sla_compliance_pct": 85.26,
+      "sla_breach_pct": 14.74
+    },
+    {
+      "year_month": "2025-11",
+      "total_tickets": 396,
+      "resolved_tickets": 345,
+      "open_tickets": 51,
+      "avg_resolution_hours": 24.91,
+      "sla_met_count": 276,
+      "sla_breached_count": 69,
+      "sla_compliance_pct": 80.0,
+      "sla_breach_pct": 20.0
+    },
+    {
+      "year_month": "2025-12",
+      "total_tickets": 457,
+      "resolved_tickets": 402,
+      "open_tickets": 55,
+      "avg_resolution_hours": 21.58,
+      "sla_met_count": 321,
+      "sla_breached_count": 81,
+      "sla_compliance_pct": 79.85,
+      "sla_breach_pct": 20.15
+    }
+  ]
+}
